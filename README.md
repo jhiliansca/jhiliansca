@@ -26,7 +26,7 @@
 
 ## 📌 Sobre Mí
 
-Soy **Ingeniera de Software** orientada a la creación de sistemas complejos donde convergen el **Desarrollo Full Stack**, la **Inteligencia Artificial (Computer Vision / Deep Learning)** y la **Ciberseguridad**. 
+Soy **Ingeniera de Sistemas** en ascenso, orientada a la creación de sistemas complejos donde convergen el **Desarrollo Full Stack**, la **Inteligencia Artificial (Computer Vision / Deep Learning)** y la **Ciberseguridad**. 
 
 Mi enfoque abarca desde el modelado de software estructurado y arquitectura de datos hasta la implementación de modelos predictivos y plataformas web escalables.
 
