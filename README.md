@@ -172,5 +172,4 @@ Mi enfoque abarca desde el modelado de software estructurado y arquitectura de d
 ---
 
 <p align="center">
-  <sub>Desarrollado con ❤️ por <b>Jhilian Sejas</b> • 2026</sub>
 </p>
